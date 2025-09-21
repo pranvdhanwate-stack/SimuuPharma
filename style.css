@@ -1,0 +1,262 @@
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Orbitron:wght@700&display=swap');
+
+/* --- THEME: FUTURISTIC LAB --- */
+:root {
+    --primary-glow: #00e1ff;
+    --secondary-glow: #ff00c1;
+    --success-glow: #00ff87;
+    --error-glow: #ff005d;
+    --background-dark: #0d1117;
+    --card-bg: rgba(22, 27, 34, 0.8);
+    --border-color: rgba(139, 148, 158, 0.3);
+    --text-primary: #c9d1d9;
+    --text-secondary: #8b949e;
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+/* --- Global Styles --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.7;
+    background-color: var(--background-dark);
+    background-image: linear-gradient(rgba(13, 17, 23, 0.95), rgba(13, 17, 23, 0.95)),
+                      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23161b22' fill-opacity='0.4'%3E%3Cpath opacity='.5' d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h15v-9H0v-1h16v9h1v-9h9v9h1v-9h9v9h1v-9h9v9h1v-9h9v9h1v-9h9v9h1v-9h9v9h1v-9h9v9h1v-9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9zm-1 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9z'/%3E%3Cpath d='M6 5V0h1v5h4v1H7v4H6V6H2V5h4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    color: var(--text-primary);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: var(--card-bg);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(10px);
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    text-shadow: 0 0 10px var(--primary-glow);
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    margin: 0 0.3rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+nav ul li a:hover {
+    background-color: var(--primary-glow);
+    color: var(--background-dark);
+    text-shadow: none;
+}
+.nav-active {
+    background-color: var(--primary-glow);
+    color: var(--background-dark) !important;
+    font-weight: 700;
+}
+
+/* --- Main Content & Cards --- */
+main {
+    padding: 2.5rem 0;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.5s ease-in-out;
+}
+.card h2, .card h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-glow);
+    margin-bottom: 1rem;
+    text-shadow: 0 0 5px var(--primary-glow);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Homepage Hero Section --- */
+.hero {
+    text-align: center;
+    padding: 5rem 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+.hero h2 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    text-shadow: 0 0 15px var(--primary-glow);
+}
+.hero p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+/* --- Instrument Grids --- */
+.instrument-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.instrument-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    text-align: center;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+}
+.instrument-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-glow);
+    box-shadow: 0 0 25px rgba(0, 225, 255, 0.3);
+}
+.instrument-card h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-glow);
+}
+.instrument-card p {
+    color: var(--text-secondary);
+}
+.instrument-card .card-content {
+    padding: 1.5rem;
+    flex-grow: 1;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    background: transparent;
+    color: var(--primary-glow);
+    padding: 0.8rem 1.8rem;
+    text-decoration: none;
+    border-radius: 50px;
+    border: 2px solid var(--primary-glow);
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0.5rem;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px var(--primary-glow);
+}
+.btn:hover {
+    background: var(--primary-glow);
+    color: var(--background-dark);
+    box-shadow: 0 0 15px var(--primary-glow);
+    transform: scale(1.05);
+}
+.btn:disabled {
+    border-color: #444;
+    color: #444;
+    cursor: not-allowed;
+    transform: scale(1);
+    background: transparent;
+    text-shadow: none;
+    box-shadow: none;
+}
+
+/* --- NEW: Quiz Styles --- */
+#quiz-page .card {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#question-text {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    min-height: 50px;
+    text-align: center;
+}
+#quiz-progress-bar-container {
+    width: 100%; height: 8px; background-color: rgba(0,0,0,0.3); border-radius: 5px; margin-bottom: 2rem;
+}
+#quiz-progress-bar {
+    width: 0%; height: 100%; background-color: var(--primary-glow); border-radius: 5px; transition: width 0.3s ease;
+    box-shadow: 0 0 10px var(--primary-glow);
+}
+.option-btn {
+    display: block; width: 100%; background: transparent; color: var(--text-secondary);
+    border: 1px solid var(--border-color); padding: 1rem; margin: 0.8rem 0;
+    cursor: pointer; font-size: 1.1rem; border-radius: 8px; text-align: left;
+    transition: all 0.3s ease;
+}
+.option-btn:hover:not([disabled]) {
+    border-color: var(--primary-glow);
+    color: var(--primary-glow);
+    background-color: rgba(0, 225, 255, 0.1);
+}
+.option-btn.correct {
+    border-color: var(--success-glow) !important;
+    background-color: rgba(0, 255, 135, 0.1) !important;
+    color: var(--success-glow) !important;
+    font-weight: bold;
+}
+.option-btn.incorrect {
+    border-color: var(--error-glow) !important;
+    background-color: rgba(255, 0, 93, 0.1) !important;
+    color: var(--error-glow) !important;
+    font-weight: bold;
+}
+.option-btn:disabled {
+    opacity: 0.5;
+}
+#feedback-text {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    min-height: 30px;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 2.5rem 0;
+    background: #000;
+    color: #555;
+    margin-top: 3rem;
+    border-top: 1px solid var(--border-color);
+}
